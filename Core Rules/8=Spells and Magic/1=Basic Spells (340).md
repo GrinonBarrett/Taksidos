@@ -3386,7 +3386,7 @@ If the spellcheck is a critical success, you may use any training you have with 
 
 **Critical Failure**: Your fingertip glows dimly, and then flashes in a fraction of a moment. This inflicts a rafiant attack against yourself with a bonus equal to the spellcheck's points of failure for the purpose of determining a critical hit. You are also blind for a number of phases equal to the spell's tier +1. Anything that can see in your general direction has certainly spotted you.
 
-### N (6
+### N (7
 
 #### Naked Ward
 
@@ -3415,6 +3415,34 @@ If the spell check was a critical hit, a cone of effect can be super imposed wit
 **At Higher Tiers**: For each tier beyond 2nd, in addition to the above noted benefits, you may grant the attacks an additional +1 bonus for the purpose of inflicting a critical hit.
 
 **Critical Failure**: You produce needles from within your body, which attempt to exit from you. Inflict a number of unlisted damage type attacks against yourself equal to half of the spell's tier. A critical hit will inflict a hemorrhage against you (or an additional wound if you are immune to bleeding). If such an attack would qualify to damage armor, you still project the stream of needles as though you successfully cast the spell- but those attacks have disadvantage.
+
+#### Nekrapolism
+
+**Minimum Tier**: 3
+
+**Casting Time**: 3 actions
+
+**Effect**: You touch a creature with a skeletal structure. It must succeed a [Fort] save or experience the following for a number of minutes equal to the points of failure;  
+* Its [Body] score is now equal to its [Body] bonus. Recalculate the [Body] bonus accordingly.
+* Your movement is speed is reduced by half.
+* Disadvantage on attack rolls and skill checks involving the body or use of tools.
+* Disadvantage on Athletics checks.
+* It is vulnerable.
+* If knocked prone (and not simply made prone for a set time by an effect), it cannot be un-prone under its own power.
+* If prone, attacks against it have advantage.
+* If the save was a critical failure, the creature must make an incapacitation save.
+
+If used against a creature of undeath who is primarily skeletal it will also cause that creature to lose points of undeath equal to its original [Body] score + spellcheck's points of success for each tier of this spell.
+
+If the spellcheck is a critical success, you may choose to cause a percentage chance for the effects to be made permanent when an attack against that creature is auccessful to any degree. The % chance is equal to the spell's tier.
+
+The spell can also be used for checks involving curing a wound or other malady involving a creature's bone. This is equal to the spell's tier.
+
+A critical success on the save by the creature makes it immune to your castings of this spell for a number of hours equal to the points of success divided by the spell's tier.
+
+**At Higher Tiers**: The benefits for casting at higher levels is noted above.
+
+**Critical Failure**: You suffer the affects of this spell for as long as you have spell sickness.
 
 #### Nightburn
 
