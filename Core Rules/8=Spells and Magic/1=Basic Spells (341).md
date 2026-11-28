@@ -5059,7 +5059,7 @@ A creature bound by this spell is not considered immobile, grappled, or prone.
 
 **Critical Failure**: You turn to face the triggering subject, but find yourself dazed for a number of rounds equal to the spell's tier.
 
-### U (4
+### U (5
 
 #### Undying Globe
 
@@ -5133,6 +5133,21 @@ You may concentrate on this spell when you cast it, forfeiting actions, reaction
 **At Higher Tiers**: For each tier beyond minimum, in addition to the benefits noted above, the range is increased by 1.5 yards.
 
 **Critical Failure**: The circle is produced, but only inflicts the initial attack. Immediately after, runes and mystical shapes produced by the circle swirl and close in on you, inflicting the same sort of attack against yourself. Any undead or ephemeral creature, must succeed a [Will] save with a DV equal to triple the spell's tier + 4 or treat you as the target of its hostility for a number of rounds equal to the spell's tier. Such a creature must attempt to harm you in any way it can, even if it was friendly.
+
+#### Umbral Dart
+
+**Minimum Tier**: 1
+
+**Casting Time**: 2 actions
+
+**Effect**: You must be in darkness to cast this spell. You hurl a dart of negative light at a creature which is not in darkness to inflict an undamaging ray attack. This dart gains a bonus to the attack roll for each level of light they are 8n beyond darkness. In place of wounding, the creature instead is the subject of an aura extending 2 inches from themselves in which all light is reduced by 2 levels. A creature affected by this aura has a penalty to all spellchecks, counterspell checks, and saves against magic equal to the spell's tier. A critical hit from the attack is treated as that of a radiant attack.  
+The aura lasts for a number of minutes equal to the attack's points of success multiplied by the spell's tier.
+
+A critical success with the spellcheck grants advantage to the attack.
+
+**At Higher Tiers**: The benefits for casting at higher levels is noted above.
+
+**Critical Failure**: You suffer the affects of this spell (granting the attack a bonus against you equal to the spellcheck's points of failure) and are blind as long as you have spell sickness.
 
 ### V (16  
 
