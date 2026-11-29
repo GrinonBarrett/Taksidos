@@ -322,7 +322,7 @@ If the spellcheck was a critical success, you may choose to explode with necroti
 **Critical Failure**: You die.
 
 
-### B (17
+### B (18
 
 #### Band of Thorns
 
@@ -437,6 +437,21 @@ This globe produces bright light in it path, which extends fair light out 5 yard
 **At Higher Tiers**: For each tier beyond minimum, the range is increased by 3 yards and the attack gains a +1 bonus.
 
 **Critical Failure**: You have angered some great power, having a radiant attack inflicted against you and receiving an additional 1d4+X spell-sickness. Where X is half (round down) of the spell's tier. You produce light like a torch for a number of rounds equal to the spell's tier. Anyone gazing upon the light will get an eerie feeling.
+
+#### Blood Ward
+
+**Minimum Tier**: 2
+
+**Casting Time**: 5 actions
+
+**Duration**: 4 hours
+
+**Effect**: As part of the casting, you sacrifice a hitpoint. A creature you touch receives a magical shield which allows it to ignore the next attack that would be successful to any degree against it during the duration. Additionally, if something would inflict an instance of hemorrhaging against it, the subject may choose to forfeit the protection of this spell to prevent that.  
+If you have no remaining hitpoints, the spell has no effect.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond 5th, you may choose to either increase the range by 3 yards or duration by half.
+
+**Critical Failure**: You simply lose the hitpoint.
 
 #### Bonding Shackle
 
