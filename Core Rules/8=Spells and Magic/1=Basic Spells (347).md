@@ -615,7 +615,7 @@ The user must succeed a [Rflx] save equal to the spellcheck's difficulty or also
 
 **Critical Failure**: You somehow manage to cover yourself in spores instead and receive a fire attack at the end of each phase for a number of phases equal to the spell's tier. These spores can still burn you in water or similar fluids.
 
-### C (18
+### C (19
 
 #### Call Lightning
 
@@ -946,6 +946,24 @@ You may only produce a number of items equal to the tier of the spell, with a cr
 * You may produce an additional item.
 
 **Critical Failure**: The ice shatters, inflicting a piercing attack against you with a bonus equal to the tier of the spell for the purpose of determining if it is a critical hit.
+
+#### Cwaluvalder
+
+**Minimum Tier**: 3
+
+**Casting Time**: 1 reaction, which you take in response to dying
+
+**Range**: 10 yards
+
+**Effect**: You conjure a shadowy serpentine spirit of death to strike a foe within range, treat as a necrotic attack. If the attack would qualify to damage the foe's armor or be a critical hit, it wraps around the foe causing them to be immobile. The creature may attempt an [Empy] save as an action to remove it with a DV equal to the spellcheck result + double the spell tier. At the end of each round, if it is wrapped around a foe or object, it inflicts a crushing attack against it and permanently reduces its [Empy] by 1.
+
+The spirit ceases to be after a number of rounds equal to the spell's tier.
+
+If the spellcheck was a critical success, the attack may be changed to a biting attack.
+
+**At Higher Tiers**: In addition to the above noted benefits, for each tier beyond minimum, the range is multiplied by the spell's tier.
+
+**Critical Failure**: Nothing happens.
 
 ### D (21
 
