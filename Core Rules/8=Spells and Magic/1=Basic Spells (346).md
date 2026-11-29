@@ -2239,7 +2239,7 @@ If it is damaged, fails an incapacitation save in any degree, or would be divide
 
 **Critical Failure**: You transform, regardless of what creature you tried to affect. You have managed to lose your wits in the process, you are immobile during the duration. This lasts for a number of rounds equal to the points of failure plus the spell's tier.
 
-### H (16
+### H (17
 
 #### Hablliwism
 
@@ -2302,6 +2302,20 @@ This spell can only affect Ephemera, Fiends, Monsters, and Undead creatures.
 **At Higher Tiers**: When cast at 2nd tier or greater, for each tier beyond minimum, the drange is increased by 5 yards.
 
 **Critical Failure**: You attract all would be targets to you and garner an additional point of the spell sickness.
+
+#### Harmonize
+
+**Minimum Tier**: 7
+
+**Casting Time**: 2 hours
+
+**Range**: 1 yard
+
+**Effect**: You concentrate on another creature which must be within range for the entirety of casting the spell. Choose a wound which it has received within a number of days equal to the spell's tier or any instance of Archeblight. It is recovered. You may expend hitpoints when casting this spell. Each hitpoint expent grants a 1d4-1 bonus to the spellcheck.
+
+**At Higher Tiers**: In addition to the above noted benefits, for each tier beyond minimum, the range is multiplied by the spell's tier.
+
+**Critical Failure**: You take the wound from that creature (if you can possess it) and now suffer from it. If you cannot, you gain a random wound and an instance of archeblight. You cannot cast this spell so long as you still have spell sickness.
 
 #### Havery
 
