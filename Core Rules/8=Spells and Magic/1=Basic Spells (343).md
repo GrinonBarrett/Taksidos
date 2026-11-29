@@ -1489,7 +1489,7 @@ If the spellcheck is a critical success, you may alter the distance the blades t
 
 **Critical Failure**: The sphere originates just beneath you, propelling you upwards and making you prone, in addition to ejecting other creatures and objects as normal. You then fall. The sphere ceases to exist by the time you would reenter its space from the fall.
 
-### F (22
+### F (23
 
 #### Fallen Words
 
@@ -1827,6 +1827,18 @@ The spell you recall cannot be one which was ccast more than a number of rounds 
 **At Higher Tiers**: The benefits of higher tiers are presented above.
 
 **Critical Failure**: Roll d4s equal to this spell's tier. You gain spell sickness equal to the result and cannot attempt to cast this spell to duplicate the same instance of that spell.
+
+#### Furious Blast
+
+**Minimum Tier**: 5
+
+**Casting Time**: 7 actions
+
+**Effect**: Choose an exotic damage type. You cause a massive wave of magical energy to blast forth. This is a 17 yard cone. Everything within the cone suffers an attack of the selected type. Then a ki attack is inflicted against it with disadvantage. If the initial attack against a creature was successful, the disadvantage can be ignored. Additionally, the ki attack gains an instance of advantage against ephemeral and fey creatures.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond 5th, you may choose to either increase the range by 1.5 yard or grant the initial attack a +1 bonus for the purpose of inflicting a critical hit.
+
+**Critical Failure**: You receive an attack of the selected type and each creature within 1 yard of your (including yourself) receive a ki attack as energy explodes from you. The attacks inflicted against you this way receive a bonus equal to the spell's tier for the purpose of inflicting a critical hit.
 
 #### Fyrvalder
 
