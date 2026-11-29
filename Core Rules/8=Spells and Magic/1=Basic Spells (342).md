@@ -3630,7 +3630,7 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 
 **Critical Failure**: You falter in projecting the waves and inflict a sonic attack against yourself with a bonus equal to the spell's tier.
 
-### P (21
+### P (22
 
 #### Pagomancy
 
@@ -3876,6 +3876,18 @@ A creature affected this way can see the effects of a Hypoaftepathy spell as a r
 * Increase the duration by half an hour
 
 **Critical Failure**: You are being watched. You have disadvantage on [Empy] checks and saves and counterspell checks so long as you still have spell sickness. You also have disadvantage on saves against illusory effects during this time.
+
+#### Pocketry
+
+**Minimum Tier**: 1
+
+**Casting Time**: 1 action
+
+**Effect**: You tuck an item in one of your hands into a pocket or slip of your clothing. The item disappears for up to an hour, though you can recall the item as an action beforehand by magically removing it from a pocket, article of clothing, or with sleight of hand if you wish.
+
+**At Higher Tiers**: When cast at 2nd tier or greater, for each tier beyond 1st, the time that the object disappears for is doubled.
+
+**Critical Failure**: You somehow manage to place the object in a very inconvenient place on your persons and receive 1d2 additional spell sickness.
 
 #### Poison Nova
 
