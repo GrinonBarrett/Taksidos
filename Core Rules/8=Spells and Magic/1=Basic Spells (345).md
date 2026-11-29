@@ -4756,7 +4756,22 @@ Those that drink the water of this spell suffer 1d3 points of spell sickness equ
 
 **Critical Failure**: You have managed to really mess up the enchantment. The subject is prone for 1d4 rounds times the spell's tier and you are petrified for a number of rounds equal to the spell's tier as a msyterious fog encases around you.
 
-### T (19
+### T (20
+
+#### Take Pain
+
+**Minimum Tier**: 5
+
+**Casting Time**: 15 minutes
+
+**Duration**: 4 hours
+
+**Effect**: As part of the casting, you sacrifice a hitpoint. A creature you touch receives a magical shield which allows it to ignore the next attack that would be successful to any degree against it during the duration. Additionally, if something would inflict an instance of hemorrhaging against it, the subject may choose to forfeit the protection of this spell to prevent that.  
+If you have no remaining hitpoints, the spell has no effect.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond 5th, you may choose to increase the duration by half.
+
+**Critical Failure**: You simply lose the hitpoint.
 
 #### Telekinesis 
 
