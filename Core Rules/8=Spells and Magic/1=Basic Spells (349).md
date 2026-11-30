@@ -5247,7 +5247,7 @@ A critical success with the spellcheck grants advantage to the attack.
 
 **Critical Failure**: You suffer the affects of this spell (granting the attack a bonus against you equal to the spellcheck's points of failure) and are blind as long as you have spell sickness.
 
-### V (16  
+### V (17  
 
 #### Vapors
 
@@ -5413,6 +5413,20 @@ Attacks from this spell treat an affected creature as though it was not wearing 
 **At Higher Tiers**: Each tier beyond minimum allows you to extend the range of the spell's range by 1 yard.
 
 **Critical Failure**: You still produce the shockwave, but it suffers a -4 penalty to the attack roll and attacks you. You are still vulnerable until the end of the round, including when you are attacked by the spell.
+
+#### Vitalsense
+
+**Minimum Tier**: 4
+
+**Casting Time**: 3 actions
+
+**Range**: 10 yards
+
+**Effect**: You reach out to know the hitpoints possessed by every creature within range. If there is a creature of undeath, you are aware of it.
+
+**At Higher Tiers**: When cast at 5th tier or greater, for each tier beyond minimum, the range is increased by half.
+
+**Critical Failure**: Your senses swirl about you momentarily. You suffer disadvantage on [Prcp] and [Fort] saves against magical effects so long as you have spell sickness.
 
 #### Vlepancy
 
