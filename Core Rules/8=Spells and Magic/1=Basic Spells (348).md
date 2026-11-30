@@ -4317,7 +4317,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (28
+### S (29
 
 #### Sapiafi
 
@@ -4581,6 +4581,18 @@ Excluded creatures include Constructs, Elementals, Ephemera, Fiends, and Undead.
 **At Higher Tiers**: Each tier beyond minimum sees the sphere extend out an additional foot in all directions.
 
 **Critical Failure**: Flip a coin. If tails, you produce the sphere centered on you lasting for a single round. Regardless, you are completely frozen (see condition).
+
+#### Spiteful Cry
+
+**Minimum Tier**: 2
+
+**Casting Time**: 1 reaction, which you take in response to your spell being successfully countered by a counterspell check's critical success
+
+**Effect**: You release a horrifying screech accompanied by some impossible flash of fantastic flair. The creature which countered your spell receives spell sickness equal to the spell's tier. That creature must then perform a save of an attribute which matches your [Magic]. If it failes, you know its exact location for a number of minutes equal to the points of failure multiplied by the spell's tier. If the save is a critical failure, it also receives archeblight.
+
+**At Higher Tiers**: The benefits for casting at higher tiers is noted above.
+
+**Critical Failure**: Your voice sharply grates against your own hearing. You receive spell sickness equal to half (rounded up) of the countered spell's intended tier.
 
 #### Spiteful Retort
 
