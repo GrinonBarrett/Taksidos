@@ -4165,7 +4165,23 @@ If the spellcheck is a critical success, the creature will always know the direc
 
 **Critical Failure**: There is no creature coming to your call. All creatures of its kind will be hostile to you as long as you have spell sickness. You cannot conjure a creature of that kind so long as you have spell sickness.
 
-### R (12
+### R (13
+
+#### Rain Dance
+
+**Minimum Tier**: 1
+
+**Casting Time**: 1 hour
+
+**Range**: 1 mile
+
+**Effect**: You cause the local weather systems to converge in an alternate manner. This causes the likelihood of rain for the next 1d4+3 days to be a percentage equal to the spellcheck result plus the square of the spell's tier. Each day, this is reduced by half. If the natural weather systems would have a higher chance of rainfall, that is used instead. If the local area is one which rarely receives rain, the odds of rain from this spell are halved.
+
+If the spellcheck is a critical success, a number of clouds will begun to form overhead within a handful of minutes.
+
+**At Higher Tiers**: When cast at 2nd tier or greater, in addition to the benefits noted above, the range of the spell may be increased to being up to a number of miles equal to the spell's tier squared.
+
+**Critical Failure**: Nothing seems to happen.
 
 #### Rage Fist
 
