@@ -629,7 +629,7 @@ The user must succeed a [Rflx] save equal to the spellcheck's difficulty or also
 
 **Critical Failure**: You somehow manage to cover yourself in spores instead and receive a fire attack at the end of each phase for a number of phases equal to the spell's tier. These spores can still burn you in water or similar fluids.
 
-### C (19
+### C (20
 
 #### Call Lightning
 
@@ -666,6 +666,24 @@ This spell is capable of binding amorphous creatures and ephemera. Creatures bou
 **At Higher Tiers**: When cast at 5th tier or higher, in addition to the benefits noted above, you may increase the range by 3 yards.
 
 **Critical Failure**: You exclusively bind yourself with the radiant swords instead, for a number of phases equal to the spell's tier doubled. During this time you are immobile (as the spell would normally do). At the end of each action phase, you are subject to an attack. If even, it is radiant. If odd, it is a cutting attack. These attacks do not concern themselves with the protection afforded by the blades. The spell produces light from you as though you were the cylinder edge.
+
+#### Chain of Destruction
+
+**Minimum Tier**: 5
+
+**Casting Time**: 5 actions
+
+**Range**: 300 yards
+
+**Effect**: You fire a triple helix shaped chain of energy at a foe within range. This is a ray necrotic attack, a ray psychic attack, and a ray fire attack. Each attack gains a bonus equal to the instances of Archeblight possessed by the foe. Any incapacitation saves made as a result of these attacks suffer a penalty equal to the number of attacks from this spell which have already been successful against it. If the creature is killed this way, it is completely disintegrated and cannot be reanimated by any means.
+
+If two attacks are successful and any attack from this spell would qualify to damage armor, a duplicate of this spell is cast against the nearest creature to the target which has not already been afflicted by this spell or one of its duplicates this way. The maximum range for this is a number of yards equal to the spellcheck result.
+
+If the spellcheck is a critical success, it will inflict an additional exotic attack (non a ray attack) of your choice if all three initial attacks are successful against a foe.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, the range is increased by 1/3.
+
+**Critical Failure**: You receive a ki attack, necrotic attack, electric attack, psychic attack, and fire attack. Each of these ignore armor and gain a bonus equal to the spell's tier for the purpose of inflicting a critical hit.
 
 #### Changing
 
