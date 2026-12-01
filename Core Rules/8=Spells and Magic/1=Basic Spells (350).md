@@ -1891,7 +1891,7 @@ The caster may use their reaction to redirect the spirit to attack another, infl
 
 **Critical Failure**: The spirit conjured is quite upset with you. It grapples you for a number of rounds equal to the spell's tier. You cannot fight against this. During the primary action phase while you are grappled, it inflicts a biting attack against you. During the secondary action phase of each such round, it inflicts a fire attack. You are prone during this time.
 
-### G (20
+### G (21
 
 #### Generovulnusism
 
@@ -2064,6 +2064,22 @@ A critical success on the save prevents the creature from being affected by the 
 * The casting time is reduced by 1 action (to a minimum of 1 action)
 
 **Critical Failure**: The powers you sought to invoke have burdened you with deformity and a touch of madness. You lose [Empy] equal to the spell's tier and are petrified as long as you have spell sickness. Each point of [Empy] lost this way can be recovered as a wound.
+
+#### Gracious Boon
+
+**Minimum Tier**: 2
+
+**Casting Time**: a short rest
+
+**Range**: 10 yards
+
+**Duration**: 12 hours
+
+**Effect**: You transfer the healing and energy of your short rest into another creature which must remain within range for the entirety of the casting time. This deprives you of any benefits you would have received from the short rest. Next time the subject is wounded or rests during the duration of this spell, it immediately gains the benefits of a short rest.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range is increased by half and the duration is doubled.
+
+**Critical Failure**: You simply lose the opportunity to gain any benefits of the short rest or the spell.
 
 #### Grand Garbing
 
