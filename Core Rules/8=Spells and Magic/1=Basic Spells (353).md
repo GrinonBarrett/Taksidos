@@ -5568,7 +5568,7 @@ This can blow away gasses and vapors, including those of a magical nature.
 
 **Critical Failure**: You create a strange vortex which instead inflicts the undamaging attack against you. It then also does so at the end of each round for a number of rounds equal to the spell's tier.
 
-### W (22
+### W (23
 
 #### Waedervalder
 
@@ -5880,6 +5880,22 @@ The grimoire is destroyed by this.
 **At Higher Tiers**: When cast at 3rd tier or greater, in addition to the benefits noted above, the tattoo lasts half again as long.
 
 **Critical Failure**: You see the pages blot and crumble to dust. No transfer occurs.
+
+#### Wraith's Claw
+
+**Minimum Tier**: 3
+
+**Casting Time**: 2 actions
+
+**Range**: 20 yards
+
+**Effect**: You direct a spirit to harm a creature within range, inflicting a ki or necrotic attack (your choice). A critical hit will not inflict a traditional critical hit effect but instead apply 1d4 points of spell sickness. If the attack is successful it will then inflict a cutting attack which ignores armor. If either attack would qualify to damage armor, it will then affect the nearest creature which has not already been affected by this spell.
+
+If the spellcheck is a critical success, the initial attack will be capable of inflicting a traditional critical hit effect and the spell sickness.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range is increased by 5 yards.
+
+**Critical Failure**: You receive a ki attack, necrotic attack, and cutting attack which each ignore armor. These attacks will gain a bonus against you equal to your spell sickness and archeblight for the purpose of inflicting a critical hit.
 
 #### Wretched Ray
 
