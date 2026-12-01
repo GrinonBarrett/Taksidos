@@ -1,6 +1,6 @@
 Basic spells are those that a newer player could be exposed to knowing. Anytime a class or species' feature allows a character to gain a spell, it should be selected from this list.
 
-### A (20
+### A (21
 
 #### Abatis
 
@@ -306,6 +306,20 @@ An ephemera creature (and any other creature not occupying the same plane of exi
 **At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, you may choose to either increase the range by 5 yards or modify each of the dice' result by 1.
 
 **Critical Failure**: Feel yourself afflicted instead. You receive an attack. If odd, sonic. If even, ki. The attack gains a bonus equal to the spell's tier for the purpose of inflicting a critical hit. You also receive a point of spell sickness and are dazed for an entire minute. All of this happens when the spell would have affected the foe had it been cast correctly.
+
+#### Aurora Flash
+
+**Minimum Tier**: 3
+
+**Casting Time**: 3 actions
+
+**Effect**: You cast a 11 yard semifan weaving blue, green, and pink light. Anything caught within the fan is subject to a cold attack and a radiant attack. If an attack would qualify to damage armor, it instead inflicts a point of spell sickness. If the spellcheck was a critical success, a successful attack will also inflict a point of spell sickness.
+
+If the spellcheck is a critical succes, you may change the shape of the spell to a fan or mikrofan.
+
+**At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond minimum, the length of the semifan is increased by 2 yards.
+
+**Critical Failure**: You must succeed a [Fort] save with a DV equal to the DV of the spellcheck + your points of failure. If failed, you are blind so long as you have spell sickness and receive a cold attack which ignores armor. If the save is a critical failure, you are also frozen for a number of phases equal to the spell's tier.
 
 #### Autobelisk
 
