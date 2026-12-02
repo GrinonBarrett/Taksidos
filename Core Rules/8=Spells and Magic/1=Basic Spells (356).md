@@ -2996,7 +2996,7 @@ If the spellcheck is a critical success, you know the precise location of the so
 
 **Critical Failure**: You instead feel some of the pain, making you vulnerable until the end of the round.
 
-### L (7
+### L (8
 
 #### Lafiancy
 
@@ -3130,6 +3130,22 @@ You may cast this on an object to make it hover at a distance above the ground n
 **At Higher Tiers**: In addition to the above listed benefits, each tier beyond minimum allows you to affect an additional creature/object or increase the hover speed by .5 yard.
 
 **Critical Failure**: You and whatever you intended on affecting begin to float but do not possess the level of control as expected. Each affected creature is prone and vulnerable, with the speed given by this spell measured in inches, not yards. This state continues for a number of rounds equal to the points of success multiplied by this spell's tier. You gain a point of spell sickness for each other creature you had sought to affect when casting this spell.
+
+#### Light of Grace
+
+**Minimum Tier**: 2
+
+**Casting Time**: 7 actions
+
+**Duration**: 8 actions
+
+**Effect**: You must be within sunlight to cast this spell. You create a 7 inch globe that puts out light like a torch. You must concentrate on the spell for it to continue. The globe hovers 1.5 yards from the ground but remains in place. You may carry the globe as an item with one hand to move it. It will hover in its current place (regardless of height) whenever you let go of it. Spell attacks which originate from or affect a creature within the globe's light have disadvantage. The globe can actually be destroyed by any attack from a physical source whose attack roll total is 8 + spell tier.
+
+If the spellcheck is a critical success, the globe can exist for some time after you lose concentration- however each such phase counts as 3 phases.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the duration is increased by half
+
+**Critical Failure**: A pillar of light comes down from the heavens against you, inflicting a number of radiant attacks against you equal to half of the spell's tier (round up). Then, at the end of each phase, a radiant attack is inflicted against you until the total number of attacks inflicted against you this way is equal to the spell's tier +1.
 
 ### M (19
 
