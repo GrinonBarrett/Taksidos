@@ -5584,7 +5584,7 @@ This can blow away gasses and vapors, including those of a magical nature.
 
 **Critical Failure**: You create a strange vortex which instead inflicts the undamaging attack against you. It then also does so at the end of each round for a number of rounds equal to the spell's tier.
 
-### W (23
+### W (24
 
 #### Waedervalder
 
@@ -5912,6 +5912,30 @@ If the spellcheck is a critical success, the initial attack will be capable of i
 **At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range is increased by 5 yards.
 
 **Critical Failure**: You receive a ki attack, necrotic attack, and cutting attack which each ignore armor. These attacks will gain a bonus against you equal to your spell sickness and archeblight for the purpose of inflicting a critical hit.
+
+#### Wrath of Heavens
+
+**Minimum Tier**: 5
+
+**Casting Time**: 4 actions
+
+**Range**: 15 yards
+
+**Duration**: 5 phases
+
+**Effect**: When you cast this spell, a brilliant cylindrical beam of light falls from the heavens, centered on a point you designate within range. The cylinder has a circular base 5 yards in width and 50 yards in height. This produces bright light for 10 yards, fair light for 50 yards beyond that, and dim light for 45 yards beyond that. The space inside of the cylinder is also bright light.
+
+Anything caught within the cylinder when the spell is cast is subject to a radiant attack. At the end of any phase, a creature within the cylinder is subject to a radiant attack, a cold attack, and a sonic attack.
+
+At the beginning of each round, the cylinder's width is increased by half. Anytime the pillar comes in contact with something this way or as the result of a creature passing through it, it inflicts a radiant attack.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, you may choose one of the following;  
+* The initial width of the cylinder is increased by 1 yard
+* The duration of the spell is increased by 1 phase
+* Any radiant attack from the spell get a +1 bonus for the purpose of inflicting a critical hit
+* The range is increased by half
+
+**Critical Failure**: A pillar of light comes down from the heavens against you, inflicting a number of radiant attacks against you equal to half of the spell's tier (round up). Then, at the end of each phase, a radiant attack is inflicted against you until the total number of attacks inflicted against you this way is equal to the spell's tier +1.
 
 #### Wretched Ray
 
