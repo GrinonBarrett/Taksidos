@@ -2489,6 +2489,8 @@ If your spellcheck was a critical success, the initial attack can still inflict 
 
 A creature which fails to any degree must also perform a [Will] save or be so overcome with fear that they have disadvantage on attacks/checks against the caster and on saves against their spells and abilities. This fear lasts for a number of minutes equal to the points of failure. A creature which has succeeded the check to any degree can spend 3 entire rounds addressing the frightened one. This allows them to attempt another save against the fear for the purpose of determining if it is a success or not.
 
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond 2nd, the ramge is increased by 7.5 yards.
+
 **Critical Failure**: You let any creature within range know your location. Inflict a sonic attack against each of those creatures against their [Prcp] score. This attack causes no wound or effect if successful to any degree. If the attack failed, an afflicted creature knows your location for a number of phases equal to the points of failure and has advantage on attacks against you during this time. You cannot cast the spell again as long as you have spell sickness and your voice will feel strained during this time.
 
 #### Hydravidity
