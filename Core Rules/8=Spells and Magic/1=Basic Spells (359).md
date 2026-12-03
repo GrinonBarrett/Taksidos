@@ -1,6 +1,6 @@
 Basic spells are those that a newer player could be exposed to knowing. Anytime a class or species' feature allows a character to gain a spell, it should be selected from this list.
 
-### A (22
+### A (23
 
 #### Abatis
 
@@ -211,6 +211,22 @@ As a reaction, it can be directed at a creature which is missing hitpoints. It m
 * Increase the stretch of the field in all directiions by 1 yard
 
 **Critical Failure**: You instead cause yourself to be electrocuted. You suffer an electric attack with a bonus equal to the spell's tier. If the attack would qualify to damage armor, a second attack is inflicted instead. Only a single additional attack could occur.
+
+#### Ampullagramy
+
+**Minimum Tier**: 2
+
+**Casting Time**: 2 actions
+
+**Duration**: 1 Hour
+
+**Effect**: You speak into a bottle, jar, box, or other container and immediately seal it by its traditional means. You may speak up to a jumber of words equal to the spell's tier. When the container is opened, your speech is audible in the exact tone and volume. Once the container is opened or destroyed, the magic dissipates.
+
+A critical success will instead allow for a number of sentances equal to half (round down) of the spell's tier.
+
+**At Higher Tiers**: When cast beyond minimum, in addition to the above noted benefits, the duration become a number of hours equal to the spell cubed.
+
+**Critical Failure**: You believe you have managed to cast the spell correctly. You have not.
 
 #### Animation
 
