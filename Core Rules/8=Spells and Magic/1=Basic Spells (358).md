@@ -1,6 +1,6 @@
 Basic spells are those that a newer player could be exposed to knowing. Anytime a class or species' feature allows a character to gain a spell, it should be selected from this list.
 
-### A (21
+### A (22
 
 #### Abatis
 
@@ -142,6 +142,20 @@ If something would attempt to damage the forcefield, you must attempt a [Magic] 
 **At Higher Tiers**: Other than the above listed benefit, for each tier beyond minimum, the distance you move if basing the distance on the spell check result is increased by 1d4+1 feet.
 
 **Critical Failure**: You trip and fall while spped, you are knocked back (in the direction you were facing) a number of feet equal to the points of failure multiplied by the spell's tier.
+
+#### Aeon Wave
+
+**Minimum Tier**: 4
+
+**Casting Time**: 3 actions
+
+**Effect**: You cause a beam of energy to emit from your fingertip. This is a .5" by .5" beam which stretches out a number of yards equal to double the spell's tier. Any creature caught within the beam suffers a radiant attack. The beam can go through inanimate matter, causing cover and shields to have no effect and allowing it to afflict a creature as though it were not wearing armor. Against a creature with spell sickness, it gains a bonus to the attack roll equal to its spell sickness.
+
+You may concentrate on the beam to continue its existence. If you do, you must make a new spellcheck (as though casting this spell again) to maintain the beam. A failure causes no issue, but simply causes the beam to cease to exist. A critical failure will incur the effects of this spell's spellcheck being critically failed, but will not incur the automatic points of spell sickness one would accrue for critically failing any spellcheck. A critical success allows you to increase the length of the beam by a number of feet up to the points of success. Furthermore, any creature capable of casting a spell may attempt a counterspell against this spell after its initial effect without knowing it, but suffers disadvantage on their spellcheck.
+
+**At Higher Tiers**: For each tier beyond minimum, in addition to the above noted benefits, the beam's length is increased by 3 yards.
+
+**Critical Failure**: You suffer a crushing attack with advantage and a number of radiant attacks that ignore armor equal to the spell's tier.
 
 #### Alarum
 
