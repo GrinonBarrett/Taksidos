@@ -2305,7 +2305,7 @@ If it is damaged, fails an incapacitation save in any degree, or would be divide
 
 **Critical Failure**: You transform, regardless of what creature you tried to affect. You have managed to lose your wits in the process, you are immobile during the duration. This lasts for a number of rounds equal to the points of failure plus the spell's tier.
 
-### H (17
+### H (18
 
 #### Hablliwism
 
@@ -2368,6 +2368,24 @@ This spell can only affect Ephemera, Fiends, Monsters, and Undead creatures.
 **At Higher Tiers**: When cast at 2nd tier or greater, for each tier beyond minimum, the drange is increased by 5 yards.
 
 **Critical Failure**: You attract all would be targets to you and garner an additional point of the spell sickness.
+
+#### Hand of Doom
+
+**Minimum Tier**: 5
+
+**Casting Time**: 3 actions
+
+**Duration**: 8 phases
+
+**Range**: 20 yards
+
+**Effect**: You produce an illusory hand at a point you designate within range. Any creature which witnesses this hand must succeed a [Will] save or be so overcome with fear that they become vulnerable-_-_. As an action or reaction, you can direct the hand to assail a creature within range of the hand. This inflicts a psychic and a crushing attack. The attacks gain advantage against a creature afflicted by spell sickness ir archeblight.
+
+If an attack from the hand is successful, the creature must succeed a [Will] save or become immobilized with fear. A critical success on the save will make the creature immune to this effect feom the same hand. An attack against a creature already afflicted with fear will restrain that creature until the end of the next phase.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, you may either increase the duration by 2 phases or the range by 1.5 yards.
+
+**Critical Failure**: You are completely immobilized for a number of phases equal to the spellcheck's points of failure. At the end of each movement phase, you receive a crushing attack. At the end of each action phase, you receive a paychic attack. You have disadvantage on saves against fear effects during this time.
 
 #### Harmonize
 
