@@ -4447,7 +4447,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (29
+### S (30
 
 #### Sapiafi
 
@@ -4659,6 +4659,22 @@ A creature must have remaining hitpoints to contribute to the percentage chance 
 **At Higher Tiers**: Each tier beyond minimum sees the attack gain a +1 bonus.
 
 **Critical Failure**: Your attempt at creating the acid far exceeded your ability to direct it. The spell instead affects you and gains a bonus equal to the spell's tier for the purpose of determinng if it is a critical hit.
+
+#### Snowblind
+
+**Minimum Tier**: 2
+
+**Casting Time**: 2 actions
+
+**Duration**: Rounds equal to the spellcheck result
+
+**Effect**: You need a handful of snow to cast this spell. Alternatively, a pinch of salt or chalk and either a piece of cotton or a cup of water can be used- but will cause disadvantage on the spellcheck. You cause a vortex of wind and snow to kick up. This is a 15 yard hemisphere centered on your position at the time of casting. This inflicts a cold attack against everything within the area (other than yourself). At the end of each phase, a cold attack is inflicted against each creature within (including yourself). An attack that inflicts a critical hit will not inflict the traditional effect, instead blinding a creature for a number of rounds equal to the points of success. An attack that qualifies to damage armor instead knocks the creature back a number of feet equal to the spell's tier.
+
+Attacks from the spell against you have disadvantage. If your spellcheck is a critical success, the spell cannot attack you.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, you may have the hemispher reach out 2.5 yards further from its center.
+
+**Critical Failure**: You explode in frost. You receive a cold attack which ignores armor and another cold attack. Each of these is per the spell's standard attacks ecept they gain a bonus equal to the spell's check.
 
 #### Sobering
 
