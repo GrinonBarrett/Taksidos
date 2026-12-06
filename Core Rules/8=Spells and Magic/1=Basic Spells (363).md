@@ -3716,7 +3716,7 @@ A critical failure on a save against this spell will incur a special wound again
 
 **Critical Failure**: The spell seems to function as normal, but it only remains subservient to you for a number of rounds equal to your [Magic] bonus minus the spell's tier (minimum of 1 round).
 
-### O (6
+### O (7
 
 #### Odiususary
 
@@ -3831,6 +3831,21 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 **At Higher Tiers**: Each tier beyond minimum allows you to extend the range of the spell's cone by 1.5 yards, but also increases the casting time by 1 action.
 
 **Critical Failure**: You falter in projecting the waves and inflict a sonic attack against yourself with a bonus equal to the spell's tier.
+
+#### Overthought
+
+**Minimum Tier**: 3
+
+**Casting Time**: 3 actions
+
+**Range**: 30 yards
+
+**Effect**: You cast a field paychic noise which reaches into the psychic plane. Any other creature within the field receives a psychic attack which gains a bonus equal to that creature's [Inte] bonus for the purpose of inflicting a critical hit.
+
+**At Higher Tiers**: When cast at 2nd tier or greater, for each tier beyond minimum, the range is increased by 3 yards.
+
+**Critical Failure**: A breach in your psyche occurs. You receive a paychic attack was a bonus equal to the spellcheck's points of failure for the purpose of inflicting a critical hit.
+
 
 ### P (22
 
