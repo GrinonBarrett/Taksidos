@@ -1027,7 +1027,7 @@ If the spellcheck was a critical success, the attack may be changed to a biting 
 
 **Critical Failure**: Nothing happens.
 
-### D (21
+### D (22
 
 #### Damper
 
@@ -1292,6 +1292,20 @@ If the spellcheck was a critical success, you may gain a bonus to one of the att
 **At Higher Tiers**: When cast at 3rd tier or greater, the attacks each get a +1 bonus for the purpose of inflicting a critical hit and the range is increased by 2.5 yards.
 
 **Critical Failure**: A strange force besets you. So long as you have spell sickness, you suffer a -1 penalty to defense and saves against magical forces.
+
+#### Diminishment
+
+**Minimum Tier**: 1
+
+**Casting Time**: 2 actions
+
+**Duration**: Rounds equal to the spell check result
+
+**Effect**: An aura of negative energy surrounds you. When your unarmed attacks would qualify to damage armor, they inflict fatigue against the foe. If you are killed while the spell is active, a syphoning blast is emitted for a number of yards equal to the spell's tier multiplied by the remaining rounds of duration. Everything within the blast must succeed a [Fort] save or receive fatigue.
+
+**At Higher Tiers**: For each tier beyond minimum, in addition to the above noted benefits, you may choose to either increase the duration by 3 rounds or increase the DV of the save by 3.
+
+**Critical Failure**: You feel extremely tired. You receive a level of fatigue.
 
 #### Disenchant
 
