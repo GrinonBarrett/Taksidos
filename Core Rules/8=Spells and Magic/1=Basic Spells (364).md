@@ -5710,7 +5710,7 @@ This can blow away gasses and vapors, including those of a magical nature.
 
 **Critical Failure**: You create a strange vortex which instead inflicts the undamaging attack against you. It then also does so at the end of each round for a number of rounds equal to the spell's tier.
 
-### W (24
+### W (25
 
 #### Waedervalder
 
@@ -5854,6 +5854,23 @@ This spell cannot affect anything which would be unaffected by spells that affec
 **At Higher Tiers**: The benefits for casting at a higher tier are noted above.
 
 **Critical Failure**: You seem to have affected yourself instead, even if you would normally be immune. You do not roll the [Fort] save to avoid it and instead use the spellcheck's points of failure to determine what the points of failure would have been for your save.
+
+#### Weird Ward
+
+**Minimum Tier**: 4
+
+**Casting Time**: 3 actions
+
+**Range**: 20 yards
+
+**Effect**: You place a protective boon over the target creature. It is immune to all forms of damage until the end of the same phase of the next round. Then, until the end of the same phase of the next round, it suffers an inversion of the boon. Anytime it would receive an attack, it suffers an additional such attack (modified as appropriate for any changes to how the attack is to be resolved if any). A creature already affected by this spell cannot be affected by another instance of an equal or lower tier and any attempt to target a creature already affected by this spell receives a penalty equal to the current instance's spell tier doubled.  
+A vaguely visible shimmer might alert other creatures to the spell's presence and a creature affected by the spell will know its effects.
+
+**At Higher Tiers**: When cast at 5th tier or greater,for each tier beyond 4th, the duration that the boon protects is increased by 1 round. This will also cause the number of duplicates of each attack inflicted against the subject to be increased by 1 during the spell's final round.
+
+**Critical failure**: You botch the ward, causing you to suffer the final round of the spell. You further suffer additional spell sickness equal to half of the spell's tier (round down).
+
+[Weird Ward Spell]: # " Created by Christopher Hasty."
 
 #### Wengevalder
 
