@@ -659,7 +659,7 @@ The user must succeed a [Rflx] save equal to the spellcheck's difficulty or also
 
 **Critical Failure**: You somehow manage to cover yourself in spores instead and receive a fire attack at the end of each phase for a number of phases equal to the spell's tier. These spores can still burn you in water or similar fluids.
 
-### C (20
+### C (21
 
 #### Call Lightning
 
@@ -836,6 +836,20 @@ If the spellcheck was a critical success, you may concentrate on the spell. Whil
 * The range of the light amplification is reduced by 1.5 yards.
 
 **Critical Failure**: You wrap yourself in blinding light. As long as you have spell sickness, you are blind. Additionally, you put out bright light for 1 yard, fair light 1 yard beyond that, and dim light for a number of yards beyond that equal to the spell's tier. This lasts for a number of minutes equal to the spell's tier.
+
+#### Cloak Trick
+
+**Minimum Tier**: 3
+
+**Casting Time**: 1 reaction which you take in response to impacting from a fall or knockback (before damage is dealt)
+
+**Effect**: You must be wearing a cloak or similar item to cast this spell. You disappear as your cloak billows and is left behind harmlessly, with yourself appearing in a space within a number of feet equal to the spellcheck from your point of origin (when the fall/knockback began). You do not suffer any damage from the impact. You will be dazed until the end of the next round as your senses recover.
+
+If the spellcheck is a critical success, you may appear within a number of feet of the impact point equal to the spellcheck result instead.
+
+**At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond minimum, you.may incease how far you appear by 3 feet.
+
+**Critical Failure**: You successfully manage to appear where you intended but suffer the force of the impact. You are then knocked back in a random sirection up to a number of yards equal to the points of failure. You are vulnerable during this time and for a number of phases after equal to the spell's tier.
 
 #### Cloaking Aura
 
