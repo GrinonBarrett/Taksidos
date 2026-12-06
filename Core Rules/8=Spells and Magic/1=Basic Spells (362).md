@@ -1027,7 +1027,7 @@ If the spellcheck was a critical success, the attack may be changed to a biting 
 
 **Critical Failure**: Nothing happens.
 
-### D (22
+### D (23
 
 #### Damper
 
@@ -1232,6 +1232,21 @@ If the spellcheck was a critical success, you may choose to have that removed ga
 **At Higher Tiers**: For each tier beyond minimum, you may choose to either double the range or increase the volume affected by half.
 
 **Critical Failure**: You have deprived yourself of air, dazing you for a number of rounds equal to the spell’s tier and receive a single additional point of spell sickness.
+
+#### Dehaunt
+
+**Minimum Tier**: 1
+
+**Casting Time**: 3 actions
+
+**Range**: 13 yards
+
+**Effect**: You press a field into existence which can interfere with ephemeral creatures. All ephemeral creatures within range suffer a ki attack. Fiends within range can also be affected, but the attack has disadvantage against it. Additionally, a fiend may use its reaction to simply ignore the spell.  
+A critical success with the spellcheck allows you to change the attack type to necrotic, psychic, or radiant.
+
+**At Higher Tiers**: When cast at 2nd tier or greater, for each tier beyond minimum, the range is increased by 3 yards.
+
+**Critical Failure**: You feel a strange force come over you, receiving an additional 1d4 points of spell sickness.
 
 #### Deject 
 
