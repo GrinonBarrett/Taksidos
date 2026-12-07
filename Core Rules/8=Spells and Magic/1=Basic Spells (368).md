@@ -4316,7 +4316,7 @@ If the spellcheck is a critical success, the creature will always know the direc
 
 **Critical Failure**: There is no creature coming to your call. All creatures of its kind will be hostile to you as long as you have spell sickness. You cannot conjure a creature of that kind so long as you have spell sickness.
 
-### R (13
+### R (14
 
 #### Rain Dance
 
@@ -4377,6 +4377,28 @@ The barrier lasts as long as you concentrate on it plus an additional number of 
 **At Higher Tiers**: When cast at 3rd tier or greater for each tier beyond 2nd, the width and height of the wall can each be increased by 1 yard.
 
 **Critical Failure**: You see the brightest light you will ever know, in a color your eyes have never been able to see before. You receive a number of radiant attacks equal to the spell's tier, which each gain a bonus equal to the spell's tier for the purpose of inflicting a critical hit. In place of standard wounds, you receive an instance of archeblight.
+
+#### Refusion
+
+**Minimum Tier**: 3
+
+**Casting Time**: 3 actions
+
+**Range**: 5 yards
+
+**Duration**: 6 rounds
+
+**Effect**: You create a field which alters the way energies interact with objects. This field extends out 10 yards from the point you designate within range. Choose a type from below. All attacks of the types listed below become the selected type (and retain any modifications to those attacks that would have been applied by their source). This does not effect poisons, venoms, or other ingested substances.
+(Acid, Cold, Electric, Fire, Ki, Necrotic, Radiant, Toxic)
+
+**At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond 3rd, you may choose to one of the following;  
+* Increase the spells range by 2.5 yards  
+* Increase the reach of the field by 2.5 yards  
+* Increase the duration by 1 round
+
+**Critical Failure**: Your transmutations backfire, causing an attack of the selected type to be inflicted against you and an unlisted attack which ignores armor. If the unlisted attack is a critical success, you receive additional spell sickness equal to the spell's tier.
+
+[Refusion Spell]: # " Created by a suggestion from Christopher Hasty about a spell that can change damage types."
 
 #### Regeneration
 
