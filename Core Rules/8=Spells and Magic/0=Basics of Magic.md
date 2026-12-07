@@ -10,7 +10,7 @@ A successful check imposes a point of spell-sickness, though a critical success 
 A character must spend a number of actions (or units of time) to cast the spell. Once the spell is cast, it occurs at the end of the phase.
 
 #### Casting Using Reaction
-Some spells let you use a reaction to cast it. This does not count as "reflexive casting" (see SPECIAl ACTIONS). You cannot cast such a a spell using your reaction during the same phase you cast another spell. A spell cast using a reaction occurs immediately.
+Some spells let you use a reaction to cast it. This does not count as "reflexive casting" (see SPECIAL ACTIONS). You cannot cast such a a spell using your reaction during the same phase you cast another spell. A spell cast using a reaction occurs immediately.
 
 ### SPELL-SICKNESS  
 Spell sickness is a cumulative -1 penalty to casting spells for an hour. If this penalty builds up, it is simply reduced by 1 per hour, instead of each individual point being lost after an hour.
