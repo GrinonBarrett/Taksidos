@@ -847,7 +847,7 @@ If the spellcheck was a critical success, you may concentrate on the spell. Whil
 
 If the spellcheck is a critical success, you may appear within a number of feet of the impact point equal to the spellcheck result instead.
 
-**At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond minimum, you.may incease how far you appear by 3 feet.
+**At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond minimum, you may increase how far you appear by 3 feet.
 
 **Critical Failure**: You successfully manage to appear where you intended but suffer the force of the impact. You are then knocked back in a random sirection up to a number of yards equal to the points of failure. You are vulnerable during this time and for a number of phases after equal to the spell's tier.
 
@@ -3306,7 +3306,7 @@ If the spellcheck is a critical success, any you were concentrating on the spell
 
 **Range**: 10 yards
 
-**Effect**: You cause scarring and disfigurement to begin upon a creature you can perceive within range. It must succeed a [Fort] save or have its [Fort] reduced by 1. If the save is a critical failure, it will either reduce its [Body] by 1 if the save result is even, or reduce its [Empy] by 1 if odd. This lasts for a number of minutes equal to the points of success on the spellcheck and the points of value on the save.
+**Effect**: You cause scarring and disfigurement to begin upon a creature you can perceive within range. It must succeed a [Fort] save or have its [Fort] reduced by 1. If the save is a critical failure, it will also either reduce its [Body] by 1 if the save result is even or reduce its [Empy] by 1 if odd. This lasts for a number of minutes equal to the points of success on the spellcheck and the points of failure on the save.
 
 If the spellcheck was a critical success, this effect is instead a wound and must be healed as such to be removed.
 
@@ -3602,7 +3602,7 @@ If the spellcheck is a critical success, you may use any training you have with 
 
 **Critical Failure**: Your fingertip glows dimly, and then flashes in a fraction of a moment. This inflicts a rafiant attack against yourself with a bonus equal to the spellcheck's points of failure for the purpose of determining a critical hit. You are also blind for a number of phases equal to the spell's tier +1. Anything that can see in your general direction has certainly spotted you.
 
-### N (7
+### N (8
 
 #### Naked Ward
 
@@ -3648,7 +3648,7 @@ If the spell check was a critical hit, a cone of effect can be super imposed wit
 * If prone, attacks against it have advantage.
 * If the save was a critical failure, the creature must make an incapacitation save.
 
-If used against a creature of undeath who is primarily skeletal it will also cause that creature to lose points of undeath equal to its original [Body] score + spellcheck's points of success for each tier of this spell.
+If used against a creature of undeath who is primarily skeletal it will also cause that creature to lose points of undeath equal to its original [Body] score + spellcheck's points of success, multiplied by the tier of this spell.
 
 If the spellcheck is a critical success, you may choose to cause a percentage chance for the effects to be made permanent when an attack against that creature is auccessful to any degree. The % chance is equal to the spell's tier.
 
@@ -3715,6 +3715,19 @@ A critical failure on a save against this spell will incur a special wound again
 **At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, you may choose to either increase the range by half or increase the DV of the save by 1.
 
 **Critical Failure**: Your efforts have inspired the subject in an unexpected manner. It gains advantage on saves against your spells so long as you have spell sickness. Your spell attacks against it have disadvantage during this time. You gain spell sickness equal to the spell's tier and are dazed until the end of the next round.
+
+#### Noxious Breath
+
+**Minimum Tier**: 2
+
+**Casting Time**: 1 action
+
+**Effect**: You exhale a 6 yard card of noxious fumes. Anything within the cone must perform a [Fort] save. A failure results in the creature being dazed until end of next round. A critical failure results in the loss of a hit point, or an incapacitation save if no hitpoints remain. Additionally, a failure in any degree will cause any other [Fort] saves made by the creature to have disadvantage and toxic attacks against that creature to have advantage, both for a number of rounds equal to the save's points of failure.  
+This cannot affect a creature which would be unable to have its flash affected by magic, even if it has a respiratory system. 
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, you may increase the cone's range by 1.5 yards.
+
+**Critical Failure**: The toxic gas you intended to create for exhalation instead manifests throughout your body. You have disadvantage on [Fort] saves so long as you have spell sickness, toxic and necrotic attacks against you have advantage so long as you have spell sickness, and you have disadvantage on incapacitation saves so long as your have spell sickness. You receive Archeblight.
 
 #### Nralling
 
