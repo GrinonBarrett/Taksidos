@@ -220,7 +220,7 @@ As a reaction, it can be directed at a creature which is missing hitpoints. It m
 
 **Duration**: 1 Hour
 
-**Effect**: You speak into a bottle, jar, box, or other container and immediately seal it by its traditional means. You may speak up to a jumber of words equal to the spell's tier. When the container is opened, your speech is audible in the exact tone and volume. Once the container is opened or destroyed, the magic dissipates.
+**Effect**: You speak into a bottle, jar, box, or other container and immediately seal it by its traditional means. You may speak up to a number of words equal to the spell's tier. When the container is opened, your speech is audible in the exact tone and volume. Once the container is opened or destroyed, the magic dissipates.
 
 A critical success will instead allow for a number of sentances equal to half (round down) of the spell's tier.
 
