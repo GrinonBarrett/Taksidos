@@ -4554,7 +4554,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (30
+### S (31
 
 #### Sapiafi
 
@@ -5024,6 +5024,22 @@ Those that drink the water of this spell suffer 1d3 points of spell sickness equ
 **At Higher Tiers**: These benefits are noted above.
 
 **Critical Failure**: You receive 1d4 points of spell sickness as things don't quite seem right. This die is increased by one step for each tier beyond minimum it was cast, if applicable.
+
+#### Suspend Animation
+
+**Minimum Tier**: 5
+
+**Casting Time**: 5 actions
+
+**Range**: 5 yards
+
+**Duration**: 2 rounds
+
+**Effect**: You cause a creature or object to cease interacting with time entirely. It remains in place, immobile. It cannot be interacted with in any way for this duration. It will still be able to perceive its surroundings during this time but will not understand the passing of time. When cast against a creature created by the Animation spell, the duration is instead equal to the spell's tier. When cast against a creature created by an Animation spell whose tier is half or less of this spell, it ceases to be animate (no longer exists as a creature) and its physical components drop to the ground.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, the range is increased by half.
+
+**Critical Failure**: You instead afflict yourself, and will then be dazed and vulnerable so long as you have spell sickness.
 
 #### Swift Bolt
 
