@@ -3902,7 +3902,7 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 **Critical Failure**: A breach in your psyche occurs. You receive a paychic attack was a bonus equal to the spellcheck's points of failure for the purpose of inflicting a critical hit.
 
 
-### P (22
+### P (23
 
 #### Pagomancy
 
@@ -4124,6 +4124,18 @@ If the spellcheck is a critical success, the subject is dazed and prone while oc
 **At Higher Tiers**: Each tier beyond minimum lets you either grant the attack a +1 bonus or grant it a +2 bonus for the purpose of inflicting a critical hit.
 
 **Critical Failure**: The conjured plasma is unstable, inflicting a a radiant attack against you and an additional attack. If the additional attack roll is even, its an electric attack. If odd, its a fire attack. The radiant attack gains a bonus against you equal to the spell's tier for the purpose of inflicting a critical hit.
+
+#### Plasmatic Wave
+
+**Minimum Tier**: 4
+
+**Casting Time**: 2 actions
+
+**Effect**: You release a wave of the sun's fury. This creates a 13 yard fan which inflicts a sundering fire attack. It also creates a 13 yard semifan that inflicts a radiant attack. Both shapes have the same point of origin.
+
+**At Higher Tiers**: When cast at 5th tier or greater, for each tier beyond minimum, the length of the fan and semifan are both increased by 2.5 yards.
+
+**Critical Failure**: You find the sun's fury unbearable, receiving a fire attack and radiant attack. Both gain a bonus equal to the spell's tier.
 
 #### Plight of Paranoia
 
