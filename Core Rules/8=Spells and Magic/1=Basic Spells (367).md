@@ -659,7 +659,7 @@ The user must succeed a [Rflx] save equal to the spellcheck's difficulty or also
 
 **Critical Failure**: You somehow manage to cover yourself in spores instead and receive a fire attack at the end of each phase for a number of phases equal to the spell's tier. These spores can still burn you in water or similar fluids.
 
-### C (21
+### C (22
 
 #### Call Lightning
 
@@ -934,6 +934,20 @@ This lasts until the end of the next round.
 * Increase the duration of the the spell by 1 round.
 
 **Critical Failure**: You fail to move anything and instead gain spell sickness equal to half (round down) of the spell. You also seem unable to begin casting this spell again for a number of rounds equal to the spell's tier.
+
+#### Coragefossery
+
+**Minimum Tier**: 2
+
+**Casting Time**: 2 actions
+
+**Range**: 5 yards
+
+**Effect**: You send a burst of psychic energy infused with an entropic invocation. If both attacks are a critical hit and/or qualify to damage armor, the subject is dazed until the end of the next round. This inflicts a psychic attack and necrotic attack against a creature within range. Cannot affect a Construct, Ephemera, Fiend, or Undead creature.
+
+**At Higher Tiers**: When cast at 2nd tier or greater, for each tier beyond minimum, the range is increased by 2 yards.
+
+**Critical Failure**: The invocation backfires, instead afflicting you. The attacks gain a bonus equal to the spell's tier for the purpose of inflicting a critical hit.
 
 #### Crassinism
 
