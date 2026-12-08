@@ -366,7 +366,7 @@ If the spellcheck was a critical success, you may choose to explode with necroti
 **Critical Failure**: You die.
 
 
-### B (18
+### B (19
 
 #### Band of Thorns
 
@@ -496,6 +496,23 @@ If you have no remaining hitpoints, the spell has no effect.
 **At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond 5th, you may choose to either increase the range by 3 yards or duration by half.
 
 **Critical Failure**: You simply lose the hitpoint.
+
+#### Bouncing Bolts
+
+**Minimum Tier**: 4
+
+**Casting Time**: 2 actions
+
+**Range**: 25 yards
+
+**Effect**: You create four magical projectiles to be directed against the same or different targets within range, these inflict a club attack. If a bolt does not strike a target, and instead impacts on a surface (a failed attack roll with an even result can be assumed to be so if there is such a surface behind the target), it will bounce off of that surface and potentially inflict an attack against a creature that would be within its path. The distance a bolt travels total cannot exceed the spell's total range. The attack roll of a bounced shot has disadvantage against any would be targets.  
+If multiple projectiles are directed towards a target, they do not inflict multiple attacks. Instead, two or more attacks are resolved as a single bolt attack which gains a +1 bonus for every additional projectile beyond 2.
+
+If the spellcheck is a critical success, and the projectile is being intentionally deflected to reach a target the caster can perceive, the attack does not receive disadvantage this way.
+
+**At Higher Tiers**: When cast at 5th tier or greater, for each tier beyond minimum, you may increase the total number of projectiles by 1 and the range by 3 yards.
+
+**Critical Failure**: You produce the bolts and they inflict their attacks with disadvantage. Any attack which fails to any degree or qualifies will be redirected to you as a result of it bouncing. If any attack would qualify to damage armor against another creature or inflict a critical hit, it does not.
 
 #### Bonding Shackle
 
