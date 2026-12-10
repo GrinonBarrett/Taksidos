@@ -4597,7 +4597,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (31
+### S (32
 
 #### Sapiafi
 
@@ -4809,6 +4809,22 @@ A creature must have remaining hitpoints to contribute to the percentage chance 
 **At Higher Tiers**: Each tier beyond minimum sees the attack gain a +1 bonus.
 
 **Critical Failure**: Your attempt at creating the acid far exceeded your ability to direct it. The spell instead affects you and gains a bonus equal to the spell's tier for the purpose of determinng if it is a critical hit.
+
+#### Smoldering Ward
+
+**Minimum Tier**: 2
+
+**Casting Time**: 2 actions
+
+**Range**: 15 yards
+
+**Effect**: You must have a piece of smoldering kindling, ash, or other combustible fuel in hand to cast this spell. A sign of smoke and fire casts its way towards a creature within range. This inflicts a fire attack. Regardless of the attack's result, if that creature inflicts an attack against you before the end of the next round- a second flash of flame erupts to inflict a fire attack against them. If their attack against you was successful, the second fire attack has advantage.
+
+If the spellcheck is a critical success, and one of the attacks is successful, you may have it burn a particular mark of your own design into the foe's flesh.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range is increased by 3 yards.
+
+**Critical Failure**: You burn yourself with the smoldering item, inflicting a fire attack against youself that ignores armor and gains a bonus equal to the spell's tier for the purpose of inflicting a critical hit. If it is successful, it leaves a burn that can be recognised by those that know fire magics.
 
 #### Snowblind
 
