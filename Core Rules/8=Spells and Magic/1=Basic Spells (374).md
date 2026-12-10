@@ -3919,7 +3919,7 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 **Critical Failure**: A breach in your psyche occurs. You receive a paychic attack was a bonus equal to the spellcheck's points of failure for the purpose of inflicting a critical hit.
 
 
-### P (23
+### P (24
 
 #### Pagomancy
 
@@ -4177,6 +4177,31 @@ A creature affected this way can see the effects of a Hypoaftepathy spell as a r
 * Increase the duration by half an hour
 
 **Critical Failure**: You are being watched. You have disadvantage on [Empy] checks and saves and counterspell checks so long as you still have spell sickness. You also have disadvantage on saves against illusory effects during this time.
+
+#### Pocket Pet
+
+**Minimum Tier**: 1
+
+**Casting Time**: 4 actions
+
+**Range**: 1 foot
+
+**Effect**: You conjure a diminutive sized creature you are familiar with from a container which has been handled by no one since you last handled it into a pocket or opening of clothing.
+
+A critical success with the spellcheck allows you to do so within the clothing worn by another.
+
+**At Higher Tiers**: When cast at 2nd tier or greater, the range is 1 yard. Then, for each tier beyond 2nd, you may choose to either double the spell's range or reduce the casting time by 1 action (to a minimum of 1). Alternatively, every two tiers beyond minimum can allow an additional size category of non-sapient creature so long as the article of clothing/container is large enough.
+
+**Critical Failure**: You instead pull out one of the creatures mentioned below (roll a d6 and compare the result), which is intent on hunting you down for a number of days equal to the spell's tier. They have advantage on all attacks and opposed checks against you so long as you have spell sickness. If cast in an aquatic environment, the narrator may replace it with a similar creature or determine that the spell protects it from drowning.  
+
+1. A baby lizard which turns into a Common Alligator.
+2. A baby chick which turns into a Direcock.
+3. A miniscule furball that becomes a Skritterfalkh.
+4. A rat which becomes a Mutated Rat (is instead a baby shark which grows into a Common Shark if cast in an Aquatic environment)
+5. A tiny lizard which becomes a Velociraptor.
+6. A palm sized rabbit that grows into a Hellhare.
+
+[Pocket Pet Spell]: [X] " Inspired by Jazmin Barnhart making a comment about 'Trouser Snakes' and being reminded of certain peers' love of using snakes for traps."
 
 #### Pocketry
 
