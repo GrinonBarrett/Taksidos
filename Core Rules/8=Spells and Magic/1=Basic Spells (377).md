@@ -3919,7 +3919,7 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 **Critical Failure**: A breach in your psyche occurs. You receive a paychic attack was a bonus equal to the spellcheck's points of failure for the purpose of inflicting a critical hit.
 
 
-### P (25
+### P (26
 
 #### Pagomancy
 
@@ -4263,6 +4263,24 @@ A mindless creature is immune to this, but you will learn of its mindless nature
 * If cast at 5th tier or higher, you instead know the name of every spell that creature knows unless it succeeds the opposed [Will] save. Choose one of those spells whose tier is less then half of this spell's. For a number of rounds equal to this spell's tier, you can identify the spell as though you knew it and may attempt to cast or counterspell the chosen spell as though you knew it.
 
 **Critical Failure**: You have tipped your hand. The creature is aware of your prying. It knows what you attempted to learn. If you used an alternative function of the spell by casting it at a higher tier, it instead applies the effect against you. Additionally, you are exposed to two psychic attacks. The first attack gains a bonus equal to the spell's tier for the purpose of determining if it is a critical hit. The second gains a bonus equal to the target's [Will] bonus for the purpose of determining if it is a critical hit.
+
+#### Prostasiam
+
+**Minimum Tier**: 2
+
+**Casting Time**: 1 reaction, which you take in response to receiving a wound
+
+**Duration**: 5 minutes
+
+**Effect**: You cast a protective ward over yourself. While this ward is active, magical attacks of the type which inflicted a wound against you have disadvantage against you.
+
+If the spellcheck was a critical success, the ward will protect against nonmagical attacks of the same nature.
+
+For the purpose of this spell, all nonexotic damage types are considered a single type.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the durations is doubled.
+
+**Critical Failure**: You find no effect.
 
 #### Pseudopsychlication
 
@@ -4857,13 +4875,13 @@ A creature must have remaining hitpoints to contribute to the percentage chance 
 
 **Casting Time**: 2 actions
 
-**Range*: 25 yards
+**Range**: 25 yards
 
 **Effect**: You produce a fine ray of light, directed at a creature within range. This is a radiant ki attack. If it is successful to any degree or qualifies to damage armor, it explodes on impact, inflicting a radiant attack against all creatures within 3 yards of it. This gains advantage against the target of the ray. The ki attack of this spell gains advantage against fiend creatures.
 
 **At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond 3rd, the ray attack gains a +1 bonus.
 
-**Critical Failure**: You have angered aome powerful source. You suffer a lo an radiant attack. You are also immobile until the end of the next phase.
+**Critical Failure**: You have angered some powerful source. You suffer a ki attack and radiant attack. You are also immobile until the end of the next phase.
 
 #### Smoldering Ward
 
