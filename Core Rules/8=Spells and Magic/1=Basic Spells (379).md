@@ -3560,6 +3560,8 @@ The chains are a forcefield and last for a number of phases equal to the spellch
 
 The spell can affect its caster with no concern. A critical success with the spellcheck causes any such attacks from the spell to have disadvantage against the caster and will also allow the caster to end the spell at will. When they do so, they may choose not to let the chains inflict the usual incapacitation save.
 
+This spell cannot affect Constructs, Elementals, Ephemera, or Fiends.
+
 **At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, the range is increased by 3 yards in addition to any other benefits.
 
 **Critical Failure**: You bind yourself for a number of rounds equal to the spell's tier. You are immobile and suffer an attack at the end of each action phase. If its odd, it is crushing. If even, it is necrotic.
