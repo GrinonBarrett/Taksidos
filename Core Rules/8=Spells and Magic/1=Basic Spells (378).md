@@ -4656,7 +4656,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (33
+### S (34
 
 #### Sapiafi
 
@@ -5109,6 +5109,22 @@ If the spellcheck was a critical success, the caster is aware of the location of
 **At Higher Tiers**: For each tier beyond minimum, the range is increased by 5 yards.
 
 **Critical Failure**: You become stuporous so long as you have spell-sickness.
+
+#### Sturmwrath
+
+**Minimum Tier**: 5
+
+**Casting Time**: 2 actions
+
+**Range**: 15 yards
+
+**Effect**: You conjure the power of storms into a concentrated ray which inflicts a force attack against a creature withon ray. If the ray attack is successful to any degree or would qualify to damage armor, it will then inflict a cold, fire, electric and sonic attack. If an attack from this spell is successful, it grants the next attack advantage. If all five attacks against a foe are successful, it becomes vulnerable until the end of the next round.
+
+Spellchecks to cast this spell are made with disadvantage in clear weather and indoors.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, the range is increased by 5 yards.
+
+**Critical Failure**: You open a rift of cyclonic energy that inflicts a force attack against each creature within range (including yourself). It then inflicts a cold, fire, and electric attack against you and a sonic attack against all creatures within a number of feet equal to the spell's tier (including yourself).
 
 #### Subversate
 
