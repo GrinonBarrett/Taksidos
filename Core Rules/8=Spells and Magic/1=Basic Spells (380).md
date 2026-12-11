@@ -3285,7 +3285,7 @@ If the spellcheck is a critical success, the globe can exist for some time after
 
 **Critical Failure**: A pillar of light comes down from the heavens against you, inflicting a number of radiant attacks against you equal to half of the spell's tier (round up). Then, at the end of each phase, a radiant attack is inflicted against you until the total number of attacks inflicted against you this way is equal to the spell's tier +1.
 
-### M (20
+### M (21
 
 #### Macabre Messenger
 
@@ -3667,6 +3667,23 @@ If the spellcheck is a critical success, you may use any training you have with 
 **At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, you may choose to either increase the reach of the ray by 3 yards or grant the attacks of the spell a +1 for the purpose of determining a critical hit.
 
 **Critical Failure**: Your fingertip glows dimly, and then flashes in a fraction of a moment. This inflicts a rafiant attack against yourself with a bonus equal to the spellcheck's points of failure for the purpose of determining a critical hit. You are also blind for a number of phases equal to the spell's tier +1. Anything that can see in your general direction has certainly spotted you.
+
+#### Mystical Knot
+
+**Minimum Tier**: 5
+
+**Casting Time**: 5 actions
+
+**Range**: 15 yards
+
+**Effect**: You must have a piece of fine cordage and a silver ring to cast this spell. As part of the casting,you tie the cordage into a knot which traps the ring. From the knot come strands of braided energy reach out to all creatures of the following types within range (Constructs, Elementals, Ephemera, Fey, Fiends and Monsters). This is a ki ray attack. Each creature afflicted by this spell finds the bindings to be a strong impediment. Such a creature has its movement speeds reduced by 2/3 and disadvantage on opposed checks. Anytime an attack against one of the bound creatures occurs, a duplicate of that attack with disadvantage is inflicted against each other creature bound by the spell.
+
+The the binding lasts as long as the knot remains.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, the range is increased by 3 yards.
+
+**Critical Failure**: You bind yourself for a number of rounds equal to the points of failure plus the spell's tier, being immobile for the whole time. If the knot is still whole after this time, you are prone so long as it still exists.
+
 
 ### N (8
 
