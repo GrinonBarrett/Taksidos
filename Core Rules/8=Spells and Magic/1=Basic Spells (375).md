@@ -3919,7 +3919,7 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 **Critical Failure**: A breach in your psyche occurs. You receive a paychic attack was a bonus equal to the spellcheck's points of failure for the purpose of inflicting a critical hit.
 
 
-### P (24
+### P (25
 
 #### Pagomancy
 
@@ -4263,6 +4263,22 @@ A mindless creature is immune to this, but you will learn of its mindless nature
 * If cast at 5th tier or higher, you instead know the name of every spell that creature knows unless it succeeds the opposed [Will] save. Choose one of those spells whose tier is less then half of this spell's. For a number of rounds equal to this spell's tier, you can identify the spell as though you knew it and may attempt to cast or counterspell the chosen spell as though you knew it.
 
 **Critical Failure**: You have tipped your hand. The creature is aware of your prying. It knows what you attempted to learn. If you used an alternative function of the spell by casting it at a higher tier, it instead applies the effect against you. Additionally, you are exposed to two psychic attacks. The first attack gains a bonus equal to the spell's tier for the purpose of determining if it is a critical hit. The second gains a bonus equal to the target's [Will] bonus for the purpose of determining if it is a critical hit.
+
+#### Pseudopsychlication
+
+**Minimum Tier**: 2
+
+**Casting Time**: 5 actions
+
+**Duration*: 5 minutes
+
+**Effect**: You create an illusory duplicate of your mind which exists solely on the psychic plane. It seems, to natives of the psychic plane, to be exactly like your mind. 
+
+A critical success with the spellcheck allows you to use it as a relay for psychic features, that is, any psychic communication or ability you have may originate from it and any psychic communication it would receive can be known to yourself.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, the range becomes equal to the square of the spell's tier -2.
+
+**Critical Failure**: You instead suffer a killer migraine. You receive a psychic attack. Additionally, so long as you have spell sickness, psychic attacks against you have advantage and your [Will] and [Inte] saves have disadvantage so long as you have spell sickness.
 
 #### Psychilysis
 
