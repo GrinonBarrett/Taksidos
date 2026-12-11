@@ -3796,7 +3796,7 @@ This cannot affect a creature which would be unable to have its flash affected b
 
 **Casting Time**: 2 Actions
 
-**Effect**: You seek to inflict a terrible curse on the foe. This curse can manifest in one of five ways as you choose. Regardless of its form of manifestation, the subject performs a [Fort] save. If the save is a success, no effect of the spell is applied to the creature. If it is a critical success, it knows exactly what you trued to inflict against it and cannot be afflicted by that same option from you for a number of hours equal to the points of success. If the save is a failure in any degree, it is affected by the curse for a number of rounds equal to the points of failure multiplied by the spell's tier. This spell cannot affect a creature which is immune to its flesh being affect by magic.
+**Effect**: You seek to inflict a terrible curse on the foe. This curse can manifest in one of five ways as you choose. Regardless of its form of manifestation, the subject performs a [Fort] save. If the save is a success, no effect of the spell is applied to the creature. If it is a critical success, it knows exactly what you tried to inflict against it and cannot be afflicted by that same option from you for a number of hours equal to the points of success. If the save is a failure in any degree, it is affected by the curse for a number of rounds equal to the points of failure multiplied by the spell's tier. This spell cannot affect a creature which is immune to its flesh being affect by magic.
 
 * Sandpaper Eyelids. Eyelids (or other features around the subject's eyes) begin to deform and harden on a micro scale, producing a painful and damaging pattern. The afflicted creature cannot concentrate because of the pain. Additionally, [Prcp] checks and saves made by the subject have disadvantage. Radiant attacks gain advantage against the subject. If the save is a critical failure, their vision is so distorted by the scraping and watering that they are effectively blind.
 
@@ -4638,7 +4638,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (32
+### S (33
 
 #### Sapiafi
 
@@ -4709,9 +4709,9 @@ If the spellcheck was a critical success, you may have the sentinel gain an addi
 
 **Duration**: 4 hours
 
-**Effect**: You produce a trap at a point within 1 yard that you designate. The traps area will contain the trigger. The trigger's area is half of the trap's range. This trigger may be set to activate based on visual changes (such as light changing), sound, or the presence of a creature. Additionally you may set the trap to delay its activation by a number of rounds up to its tier. Once the trap itself activates, it projects magically created blades out in the appointed shape. The trap then disappears. The trap will inflict thrown blades within the appropriate shape.
+**Effect**: You produce a trap at a point within 1 yard that you designate. The traps area will contain the trigger. The trigger's area is half of the trap's range. This trigger may be set to activate based on visual changes (such as light changing), sound, or the presence of a creature. Additionally you may set the trap to delay its activation by a number of rounds up to its tier. Once the trap itself activates, it projects magically created blades out in the appointed shape. The trap then disappears. The trap will inflict thrown blade attacks within the appropriate shape.
 
-The trap is a 20 yard mikrofan trAdditionally, but alternatives are available;  
+The trap is a 20 yard mikrofan Additionally, but alternatives are available;  
 * 18 yard minifan
 * 15 yard fan
 * 10 yard cone
@@ -4850,6 +4850,20 @@ A creature must have remaining hitpoints to contribute to the percentage chance 
 **At Higher Tiers**: Each tier beyond minimum sees the attack gain a +1 bonus.
 
 **Critical Failure**: Your attempt at creating the acid far exceeded your ability to direct it. The spell instead affects you and gains a bonus equal to the spell's tier for the purpose of determinng if it is a critical hit.
+
+#### Smite
+
+**Minimum Tier**: 3
+
+**Casting Time**: 2 actions
+
+**Range*: 25 yards
+
+**Effect**: You produce a fine ray of light, directed at a creature within range. This is a radiant ki attack. If it is successful to any degree or qualifies to damage armor, it explodes on impact, inflicting a radiant attack against all creatures within 3 yards of it. This gains advantage against the target of the ray. The ki attack of this spell gains advantage against fiend creatures.
+
+**At Higher Tiers**: When cast at 4th tier or greater, for each tier beyond 3rd, the ray attack gains a +1 bonus.
+
+**Critical Failure**: You have angered aome powerful source. You suffer a lo an radiant attack. You are also immobile until the end of the next phase.
 
 #### Smoldering Ward
 
