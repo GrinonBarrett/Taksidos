@@ -3285,7 +3285,7 @@ If the spellcheck is a critical success, the globe can exist for some time after
 
 **Critical Failure**: A pillar of light comes down from the heavens against you, inflicting a number of radiant attacks against you equal to half of the spell's tier (round up). Then, at the end of each phase, a radiant attack is inflicted against you until the total number of attacks inflicted against you this way is equal to the spell's tier +1.
 
-### M (19
+### M (20
 
 #### Macabre Messenger
 
@@ -3545,6 +3545,25 @@ This spell cannot be cast in sunlight. Attacks from this spell have a -2 penalty
 **At Higher Tiers**: Each tier beyond the minimum allows you to propel the flames 1.5 yards further.
 
 **Critical Failure**: You and every creature within a number of feet equal to your [Magic] bonus + 3 are subject to a ki attack and an attack of the selected type. The attacks each gain a bonus against you equal to the spell's tier for the purpose of determining a critical hit. These are standard magical attacks.
+
+#### Mortality Chain
+
+**Minimum Tier**: 5
+
+**Casting Time**: 3 actions
+
+**Range**: 20 yards
+
+**Effect**: You cast a translucent chain to a creature within range. This is a necrotic ray attack. If it succeeds, the chain branches out to affect two more creatures within a distance of no more yards from the struck creature than the spell's tier which have not been successfully damaged by this spell already. This is a necrotic ray attack. This continues until there are no more valid targets. Each creature afflicted by this spell finds the chains most uncomfortable. Such a creature has its movement speeds reduced by 1/3, has disadvantage on incapacitation saves, disadvantage on brawl checks, and will find both necrotic and ki attacks against them gain advantage. Anytime a creature bound by the chains moves in a direction (except as a result of this spell) each other creature bound by the chains is moved in the same direction by 1/3 of the distance the moving creature moved.
+
+The chains are a forcefield and last for a number of phases equal to the spellcheck's points of success. When the chains cease to be, all creatures that were bound by them perform an incapacitation save. This save has a -1 penalty for each creature that was bound by the chains which died before the spell could end.
+
+The spell can affect its caster with no concern. A critical success with the spellcheck causes any such attacks from the spell to have disadvantage against the caster and will also allow the caster to end the spell at will. When they do so, they may choose not to let the chains inflict the usual incapacitation save.
+
+**At Higher Tiers**: When cast at 6th tier or greater, for each tier beyond minimum, the range is increased by 3 yards in addition to any other benefits.
+
+**Critical Failure**: You bind yourself for a number of rounds equal to the spell's tier. You are immobile and suffer an attack at the end of each action phase. If its odd, it is crushing. If even, it is necrotic.
+
 
 #### Mortal Masque
 
