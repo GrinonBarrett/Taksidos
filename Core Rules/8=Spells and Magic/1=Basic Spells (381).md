@@ -4694,7 +4694,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (34
+### S (35
 
 #### Sapiafi
 
@@ -5210,6 +5210,20 @@ Those that drink the water of this spell suffer 1d3 points of spell sickness equ
 **At Higher Tiers**: These benefits are noted above.
 
 **Critical Failure**: You receive 1d4 points of spell sickness as things don't quite seem right. This die is increased by one step for each tier beyond minimum it was cast, if applicable.
+
+#### Surging Strike
+
+**Minimum Tier**: 2
+
+**Casting Time**: 1 reaction, which you take in response to a creature within range attempting to dodge your attack against them
+
+**Range**: 5 yards
+
+**Effect**: You hurl a lightning bolt at the creature. This is a ray electric attack. If the triggering attack failed as a result of the dodge, a second lightning bolt is sent to that foe but it has disadvantage unless the spellcheck was a critical success.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range is increased by 3 yards.
+
+**Critical Failure**: You shock yourself instead, inflicting an electric attack against yourself with a bonus equal to the spell's tier.
 
 #### Suspend Animation
 
