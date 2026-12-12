@@ -2737,7 +2737,7 @@ You may give the illusion psychic commands as an action or reaction, however it 
 
 **Critical Failure**: The hallucination feels real to you in all regards. It might also seem to have a mind of its own.
 
-### I (11
+### I (12
 
 #### Icebreaker
 
@@ -2752,6 +2752,20 @@ You may give the illusion psychic commands as an action or reaction, however it 
 **At Higher Tiers**: Each tier beyond its minimum increase the volume of ice you may affect as described above.
 
 **Critical Failure**: The ice you sought to affect explodes, inflicting a piercing attack with disadvantage against anyone within a number of feet of the ice equal to the spell's tier. If it was a creature, you still inflict the attack, but have disadvantage on the attack and do not receive a bonus based on the spell's tier.
+
+#### Iliogram
+
+**Minimum Tier**: 2
+
+**Casting Time**: 5 actions
+
+**Effect**: You write a rune upon a surface. The rune puts out light like a torch. After 1d100 unit of time, the rune will explode to inflict a radiant attack and a force attack against anything within 2 yards of it. So long as sunlight shines on the rune, it will not countdown towards this explosion. A creature touching the rune will also cause it to detonate. A critical success with the spell check allows you to set an amount of time for the rune to detonate instead, up to a number of days equal to the spell's tier with a minimum of a number of rounds equal to the spell's tier.
+
+To determine the unit of time, roll a d6. If the result is a 1, it is measured in seconds. If the result is a 2, 3 or 4, it is measured in minutes. If a 5, it is measured in half-hours. If it is a 6, it is measured in hours.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range of the explosion may be increased by 1 yard.
+
+**Critical Failure**: You fail to write the rune correctly and find yourself unable to cast spells for a number of rounds equal to the spell's tier and receive an additional 1d2 points of spell sickness.
 
 #### Illfaring
 
