@@ -1204,12 +1204,12 @@ This spell is active as long as you concentrate on it. When casting or concentra
 
 **Casting Time**: 3 actions
 
-**Range**: 3 yards
+**Range**: 5 yards
 
 **Effect**: You cast a recitation which is expressed in low, earth-shaking, tones. Everything within range is subject to a sonic attack. Additionally, every creature in range which could hear you must succeed a [Fort] save or be dazed until the end of the next phase. At the end of the phase, you may decide to continue performing the same recitation to continue the effect. This requires a spellcheck as normal, but suffers a -1 cumulative penalty for each phase you have continued this. This consumes the whole of your activity for the phase and you cannot take reactions while doing so. The attack and save occur again during each phase this is continued. Additionally, the range of the spell is increased by 1 yard after each phase.
 You cannot be affected by another's Deep Chant of lower level while reciting your own.
 
-**At Higher Tiers**: Each tier beyond the original extends the range by 1 yard.
+**At Higher Tiers**: Each tier beyond the original extends the range by 1 yard and increases how much further the spell reaches each phase by .5 yard.
 
 **Critical Failure**: Your words are instead shrill and crackled as you strain your voice. Yourself and every creature within a number of yards equal to the spell's tier suffer a sonic attack. The attack has advantage against you and disadvantage against each other creature. Your voice will sound weak until your spell-sickness has recovered.
 
@@ -3952,7 +3952,7 @@ When the duration expires, the motes fade from existence. When a mote is used, i
 
 **Effect**: You project a serious of nearly resonant waves out in a 3 yard cone. Anything within the cone is subject to a sonic attack.
 
-**At Higher Tiers**: Each tier beyond minimum allows you to extend the range of the spell's cone by 1.5 yards, but also increases the casting time by 1 action.
+**At Higher Tiers**: Each tier beyond minimum allows you to extend the range of the spell's cone by 1.5 yards.
 
 **Critical Failure**: You falter in projecting the waves and inflict a sonic attack against yourself with a bonus equal to the spell's tier.
 
@@ -4708,7 +4708,7 @@ Additionally, for every two tiers beyond 5th, the number of attacks (before bein
 
 **Critical Failure**: Your words fail to produce their intended meaning and the fumbling causes great dissonance to yourself, leaving you vulnerable for a number of rounds equal to the points of failure or until an ally spends an action helping you come to your senses.
 
-### S (35
+### S (36
 
 #### Sapiafi
 
@@ -4976,6 +4976,22 @@ Attacks from the spell against you have disadvantage. If your spellcheck is a cr
 **Effect**: You touch a creature in an attempt to help clear its mind. Reducing its inebriation by 1d4 points. A critical success allows you to remove 1d6 instead.
 
 **At Higher Tiers**: Each tier beyond minimum can either increase the points of inebriation reduced by 1 or reduce the casting time by 1 (to a minimum of 1 action).
+
+#### Sonic Boom
+
+**Minimum Tier**: 2
+
+**Casting Time**: 1 action
+
+**Range**: 10 yards
+
+**Effect**: Call a number. You cause a pinpoint concentration of intense soundwaves to smash a creature within range, inflicting a sonic attack. If it is a critical hit, it will inflict the effect of a radiant attack. If the attack result matches the called number- an explosion of force occurs. This inflicts a force attack against the creature and anything within 1.5 yards of it.
+
+A critical success with the spell check will allow the spell to explode if the attack qualified to damage armor.
+
+**At Higher Tiers**: When cast at 3rd tier or greater, for each tier beyond minimum, the range increased by 2 yards.
+
+**Critical Failure**: You instead afflict yourself with the spell.
 
 #### Soul Sear
 
@@ -5889,11 +5905,11 @@ Attacks from this spell treat an affected creature as though it was not wearing 
 
 **Casting Time**: 2 actions
 
-**Range**: 3 yards
+**Range**: 5 yards
 
 **Effect**: You produce a shockwave of disresonate energy waves, which inflicts a sonic against everything else within range. You are vulnerable until the end of the round.
 
-**At Higher Tiers**: Each tier beyond minimum allows you to extend the range of the spell's range by 1 yard.
+**At Higher Tiers**: Each tier beyond minimum allows you to extend the range of the spell's range by 1.5 yards.
 
 **Critical Failure**: You still produce the shockwave, but it suffers a -4 penalty to the attack roll and attacks you. You are still vulnerable until the end of the round, including when you are attacked by the spell.
 
